@@ -1,11 +1,14 @@
-### Hey, I'm Giorgi
+### Giorgi Magradze
 
-Systems architect and low-level software engineer focused on bare-metal environments, microkernel architecture, and performant developer tooling.
+Systems, embedded, and full-stack engineer. I build programming languages, bare-metal operating systems, deterministic runtimes, and developer tooling.
 
-- **Operating Systems:** Author of **Dali OS** — an open-source, memory-isolated microkernel and application runtime written in Rust for ARM Cortex-M & RISC-V ([blackwingdynamics/dali](https://github.com/blackwingdynamics/dali)).
-- **Languages & Compilers:** Designing **Actus** — an experimental systems programming language based on Ergative Type Theory and semantic roles ([actus-lang/actus](https://github.com/actus-lang/actus)).
-- **UI & Tooling:** Creator of **Nikala UI** and **Folio** — modern primitives, components, and documentation tooling built natively for SolidJS and Tailwind CSS v4 ([nikala.dev](https://nikala.dev)).
-- **Desktop & Systems:** Architected high-performance local runtimes and tooling using Rust, Tauri v2, and low-level system integrations.
-- **Stack:** Rust, C/C++, Go, TypeScript, ARM Cortex-M, STM32, Bare-Metal / RTOS.
+#### Selected Work
 
-[Portfolio](https://magradze.dev) • [LinkedIn](https://linkedin.com/in/magradzedev) • [Email](mailto:magradze.dev@gmail.com)
+- **[Actus](https://actus-lang.org)** — Low-level systems programming language bootstrapped in Rust (LLVM / Cranelift) with explicit semantic ownership (`erg`, `abs`, `ins`, `dat`), bit-exact `pack` layouts, `Arena`/`Region` storage, `std::wire`, compiler-checked `meta` contracts, and a built-in MCP server.
+- **Dali OS** — Bare-metal `no_std` Rust operating system for microcontrollers that runs signed `.amrn` (Amiran Native) cartridges as isolated applications—load, update, restart, and remove without reflashing or halting the device.
+- **Twin-E** — Deterministic, bounded, integer-only associative engine written in Actus.
+- **[Nikala UI](https://nikala.dev)** & **[Folio](https://folio.nikala.dev)** — SolidJS component library, hooks ecosystem, AI/MCP tooling, and file-based MDX documentation engine.
+
+---
+
+[magradze.dev](https://magradze.dev) · [Articles](https://magradze.dev/en/articles) · [LinkedIn](https://linkedin.com/in/magradzedev) · [YouTube](https://youtube.com/@magradzedev)
