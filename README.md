@@ -1,5 +1,3 @@
-### Giorgi Magradze
-
 Systems, embedded, and full-stack engineer. I build programming languages, bare-metal operating systems, deterministic runtimes, and developer tooling.
 
 #### Selected Work
